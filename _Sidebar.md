@@ -1,4 +1,4 @@
-## [About](https://github.com/Jesse989/apoc/wiki/Home)
+### [About](https://github.com/Jesse989/apoc/wiki/Home)
 
 ### - [Game Design](https://github.com/Jesse989/apoc/wiki/Game-Design)
    - [Art](https://github.com/Jesse989/apoc/wiki/Art)
