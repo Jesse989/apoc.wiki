@@ -7,3 +7,5 @@
 - [Abilities](https://github.com/Jesse989/apoc/wiki/Abilities)
 
 - [Ideas](https://github.com/Jesse989/apoc/wiki/Ideas)
+
+- [Art](https://github.com/Jesse989/apoc/wiki/Art)
