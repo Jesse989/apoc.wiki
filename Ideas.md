@@ -6,7 +6,6 @@
 
 - currency gained by defeating mobs. No looting of bodies
 
-- 3d, with cartoony graphics?
 
 - controls:
-    - classic 'wasd' with mouse
+    - classic 'wasd' with right hand ability keybinds
