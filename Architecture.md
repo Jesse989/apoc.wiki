@@ -1,2 +1,5 @@
-Game architecture
+# Game architecture
+
 Engine: Unity3d
+
+Platform: PC
